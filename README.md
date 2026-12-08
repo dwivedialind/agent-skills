@@ -6,7 +6,9 @@ interview.
 
 ## Install
 
-npx skills add <username>/<repo>
+```bash
+npx skills add dwivedialind/resume-builder-skill
+```
 
 ## What it does
 
