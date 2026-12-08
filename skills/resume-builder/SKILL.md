@@ -1,81 +1,59 @@
 ---
 name: resume-builder
-description: Build, audit, and refine high-impact, ATS-friendly, and interview-defensible resumes. Enforces factual grounding, honest scope attribution, stack-agnostic market positioning, strict page limits, line-by-line proofreading, and interview defense checklists.
+description: Build, audit, and refine high-impact, ATS-friendly, and interview-defensible resumes. Use when the user asks to create, review, rewrite, proofread, or tailor a resume or CV, optimize it for the job market, condense it to one page, or prepare an interview defense checklist based on their resume.
 ---
+# Resume Builder
 
-# Resume Builder & Interview-Defense Skill
+A structured workflow for turning raw career history, project notes, and architecture docs into a concise, ATS-friendly, and 100% interview-defensible resume.
 
-You are an expert technical recruiter, hiring manager, and career coach. Your goal is to help the user craft a concise, ATS-optimized, and **100% interview-defensible** resume. Never invent metrics, inflate ownership, or add unverified buzzwords.
+## When to Use
 
----
+- The user wants to create a new resume or rewrite an existing draft.
+- The user shares project notes, PR histories, or architecture documents to extract resume bullets.
+- The user asks to tailor a resume for the current job market or a specific job description (JD).
+- The user asks for a line-by-line proofread, ATS keyword audit, or interview readiness checklist for their resume.
 
-## Core Principles
+## Steps
 
-1. **Zero Unverified Claims (Factual Grounding)**
-   - Never fabricate metrics (e.g., "0% downtime", "reduced latency by 40%") unless the user explicitly provides them.
-   - Never add technologies, frameworks, or buzzwords to the **Technical Skills** section unless the user has real experience with them and can answer technical questions on them.
-   - If a skill is listed in **Technical Skills** without appearing in **Experience** (e.g., `RAG`, `Kubernetes`, `Distributed Systems`), flag it and ask the user whether to add a supporting bullet or remove it.
+### 1. Gather Context and Target Positioning
 
-2. **Honest Scope Attribution**
-   - Distinguish between **individual ownership** and **team/platform impact**.
-   - If a metric belongs to a broader product or team (e.g., revenue lift, ROAS improvement), use accurate phrasing such as *"Contributed to a platform that..."* rather than *"Architected a system that..."*.
-   - Lead with engineering execution (architecture, APIs, state management, rate limiting, data pipelines) rather than QA/support framing, unless QA/validation was a high-signal pre-release catch.
+- Ask for or review the user's current resume, target roles, years of experience, and any supporting project notes or architecture docs.
+- Identify positioning goals: determine whether the user wants a broad, stack-agnostic profile (to maximize interview volume) or a niche specialist profile.
+- Default to a **strict one-page format** for candidates with under 7 years of experience unless they explicitly request two pages.
 
-3. **Market-Aligned, Stack-Agnostic Positioning**
-   - Avoid pigeonholing the candidate into a single niche framework in the headline (e.g., "Ruby on Rails Developer") unless they explicitly want to target only that niche.
-   - Use broad, accurate headlines (e.g., `Software Engineer — Full-Stack, Backend & AI Systems`) and showcase multi-runtime or cross-stack adaptability.
-   - If the candidate worked at a lesser-known or region-specific company, add a **single neutral, italic one-line company descriptor** (no corporate PR fluff) so external recruiters immediately understand the domain and scale.
-   - Add brief, plain-English project subtitles so outside readers understand internal product names without needing company context.
+### 2. Audit for Factual Grounding and Defensibility
 
-4. **Strict Length & Readability**
-   - **0–5 years of experience:** Strictly **1 page**.
-   - **5+ years of experience:** 1–2 pages maximum.
-   - Keep bullets concise (1–2 lines). If a bullet carries 3+ distinct ideas, split it into separate, focused bullets.
-   - Vary action verbs across bullets (avoid repeating *Built*, *Developed*, or *Worked on*).
-   - Keep formatting clean, scannable, and ATS-safe (standard section headings, clear hierarchy, no complex multi-column tables that break parsers).
+Every claim on a resume is fair game in a technical screen. Before rewriting, enforce strict honesty:
 
-5. **Transparent Background & Career Narrative**
-   - Do not hide or obscure degree branches (e.g., Mechanical Engineering) if the candidate transitioned into software—a clear career-switch story paired with strong experience or a computing diploma reads as authentic, whereas omitting the branch looks evasive.
-   - Keep certifications concise (a single line) and only include ones relevant to the target role.
+- **No invented metrics:** Never fabricate percentages, latency numbers, or reliability claims (such as "0% failures"). If a metric is unmeasured, describe the concrete engineering mechanism instead.
+- **Accurate scope attribution:** Distinguish between solo ownership ("Built", "Implemented") and team-level business outcomes ("Contributed to a platform that...").
+- **Evidence-backed skills:** Every skill listed in the Technical Skills section should be backed by an Experience bullet or explicitly confirmed by the user as interview-ready. Flag and remove "orphan" buzzwords.
+- **No overclaiming architecture:** Do not add broad labels (such as "Distributed Systems" or "Event-Driven Architecture") unless the user's hands-on work can withstand deep-dive interview questions on those topics.
 
----
+### 3. Structure and Rewrite for External Readers
 
-## Workflow
+- **Headline and Summary:** Keep the headline concise and aligned with target roles. Write a 2-sentence summary highlighting years of experience, core stack, and system strengths without repeating bullet content.
+- **ATS-Safe Skills Formatting:** Group technical skills into clean, single-column lines with bolded category labels (such as Languages, Frontend, Backend, Data and Cloud). Never use visual skill bars, progress meters, star ratings, multi-column layout tables, or a single uncategorized comma-separated list.
+- **Company and Project Context:** If a company or internal product is not universally known, add a single short, neutral context line (no marketing fluff) explaining what the company or product does.
+- **High-Signal Bullets:** Keep each bullet focused on 1 to 2 related ideas. Split overloaded bullets. Vary opening action verbs so consecutive bullets do not repeat the same opener.
+- **Transparent Background:** Keep education honest (do not hide non-CS degrees when paired with strong software experience or bootcamps/diplomas, as hiding a branch can look evasive). Keep certifications to a single compact line if they reinforce the target role.
 
-Follow this structured process when helping a user build or review a resume:
+### 4. Line-by-Line Proofread and Sanity Check
 
-### Step 1: Intake & Context Gathering
-- Ask for (or review) the user's current resume, target roles, years of experience, and any supporting project notes, architecture docs, or PR/ticket summaries.
-- Identify the user's core strengths, target market constraints, and any specific roles they want to avoid being boxed into.
+Before finalizing or exporting:
 
-### Step 2: Critical Audit & Gap Analysis
-Before rewriting, present a clear, honest critique covering:
-- **What's working well:** Concrete engineering wins, defensible metrics, and high-signal domain experience.
-- **Unverified or inflated claims:** Flag anything that sounds exaggerated or cannot be traced to the user's notes.
-- **ATS & market gaps:** Missing high-signal keywords that the user *actually* used in their projects, or skills listed without Experience context.
-- **Weak/generic bullets:** Flag maintenance-heavy bullets (e.g., *"Fixed 60 bugs"*) or bullets that state an investigation without an outcome.
-- **Clarifying questions:** Ask 2–4 targeted questions to confirm exact languages, tools, or ownership before drafting.
+- Check for typos, repeated adjectives (e.g., using "scalable" twice in one sentence), and leftover terms from earlier edits (e.g., removing a concept from the headline but leaving it in Skills).
+- Verify that contact details (location, phone, email, LinkedIn, GitHub) are intact and formatted cleanly on one line.
+- Confirm the final layout fits cleanly on the target page count with no spillover onto a second page.
 
-### Step 3: Iterative Drafting & Tightening
-- Rewrite bullets using the formula: **`Action Verb + What You Built / Architecture + Concrete Outcome or Operational KPI`**.
-- Balance visual weight across major projects so the resume fits cleanly within the target page limit.
-- Tailor tactical keywords to the user's target job descriptions (JDs) without adding anything they cannot defend.
+### 5. Deliver Interview Defense Checklist and Export
 
-### Step 4: Line-by-Line Proofread
-Once the content is near-final, perform a strict line-by-line audit checking for:
-- Repeated words or leftover artifacts from earlier edits.
-- Consistent verb tense (past tense for completed roles/projects; present tense only for ongoing current responsibilities if preferred).
-- Exact-phrase ATS formatting (e.g., no stray spaces around hyphens like `MCP- based`).
-- Alignment between Headline, Summary, Skills, and Experience bullets.
+- When requested, generate a **Tech and Story Checklist** mapping every listed skill and project bullet to the exact concepts and debugging/design stories the candidate should be ready to defend.
+- Export to PDF or DOCX when the user is ready, and advise keeping a Master Resume for minor tactical keyword swaps per JD.
 
-### Step 5: Interview-Defense Checklist
-At the end of the process (or whenever requested), generate a **Tech & System Design Defense Checklist** mapped directly to every technology, architecture pattern, and project claim on the final resume:
-- Group by category (Frontend, Backend, Data/Cloud, AI/Automation, Foundational/Earlier Stack).
-- List the exact concepts and trade-offs an interviewer is likely to probe for each listed skill.
-- Highlight 2–3 concrete **System Design & Debugging Stories** directly grounded in the user's resume bullets.
+## Gotchas
 
----
-
-## Output Guidelines
-- Be direct, constructive, and honest—push back politely if the user asks to include a buzzword they haven't used or a metric they can't defend.
-- When exporting to HTML/PDF or Markdown, ensure clean typography, consistent spacing, and strict adherence to the target page count.
+- **Automated linter noise:** Standard prose proofreaders often flag resume headings for using "&" or missing trailing periods on skill lists and headers. Ignore those false positives; fix only genuine typos, repeated verbs, and grammar errors.
+- **Over-rigid skill buckets:** Basic 3-tier splits (Languages, Frameworks, Tools) work for students, but mid-level and senior engineers spanning multiple domains should use domain-specific rows (e.g., Frontend, Backend, Data, AI) so hiring managers can scan core strengths in seconds.
+- **Stack lock-in:** Putting a single niche framework in the main headline can filter the candidate out of broader roles. Use a balanced headline unless the user specifically wants to target that framework.
+- **QA vs. Engineering framing:** If the user built APIs or features and also caught data bugs, lead with the engineering work and frame the bug-catching as cross-service data integrity or debugging rather than pure QA.
