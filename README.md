@@ -10,6 +10,14 @@ interview.
 npx skills add dwivedialind/resume-builder-skill
 ```
 
+## Structure
+
+```
+skills/
+└── resume-builder/
+    └── SKILL.md
+```
+
 ## What it does
 
 - Rewrites or builds a resume (one page by default for under 7 years of experience)
