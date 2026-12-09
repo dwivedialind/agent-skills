@@ -7,19 +7,19 @@ A collection of Agent Skills (`SKILL.md`) for Claude Code and other agents that 
 Install all skills:
 
 ```bash
-npx skills add dwivedialind/agents-skill --all
+npx skills add dwivedialind/agent-skills --all
 ```
 
 Or install one skill:
 
 ```bash
-npx skills add dwivedialind/agents-skill --skill resume-builder
+npx skills add dwivedialind/agent-skills --skill resume-builder
 ```
 
 List what's available without installing:
 
 ```bash
-npx skills add dwivedialind/agents-skill --list
+npx skills add dwivedialind/agent-skills --list
 ```
 
 ## Skills
