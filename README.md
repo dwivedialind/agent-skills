@@ -1,4 +1,4 @@
-# agents-skill
+# agent-skills
 
 A collection of Agent Skills (`SKILL.md`) for Claude Code and other agents that support the Agent Skills format.
 
